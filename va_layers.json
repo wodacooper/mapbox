@@ -273,13 +273,8 @@
         },
         "visible": false,
            "fill": {
-            "fill-color": [
-                    "#ff55ff"
-                ],
-            "fill-opacity": 
-                [
-                    0.65
-                ]
+            "fill-color": "#ff55ff",
+            "fill-opacity": 0.65
                 
         },
         "legend": [
