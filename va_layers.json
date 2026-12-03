@@ -58,7 +58,41 @@
             "wayside_horn_no": [true,""]
         }
     },
-     "qct_dda": {
+    "transit": {
+        "name": "Transit Stops",
+        "source_id": "va_transit",
+        "url": "mapbox://wodacooper.va_transit_112326",
+        "source_layer": "hello_world",
+        "layout": {
+            "visibility": "none"
+        },
+        "visible": false,
+        "circle": {
+            "circle-radius": 5,
+            "circle-stroke-color": "#ffffff",
+            "circle-stroke-width": 1,
+            "circle-color": "#ffff55"
+        },
+        "legend": [
+            ["Transit Stops", 
+            "#ffff55"]
+        ],
+        
+        "hover": {
+            "name": [true,""],
+            "type":[true,""],
+            "address":[true,""]
+        },
+
+        "click":{
+            "name": [true,""],
+            "type":[true,""],
+            "address":[true,""],
+            "num_routes": [true,""],
+            "xlink":[true,""]
+        }
+    },
+    "qct_dda": {
         "name": "2027 QCT/DDAs",
         "source_id": "qct_dda_27",
         "url": "mapbox://wodacooper.qct_dda_27",
@@ -118,7 +152,6 @@
         }
         
     },
-
     "cities": {
         "name": "Cities and Towns",
         "source_id": "va_cities",
@@ -229,6 +262,32 @@
                 "Tidewater MSA"
             ]
         }
+    },
+    "transit_zones": {
+        "name": "Transit Zones",
+        "source_id": "va_transit_zones",
+        "url": "mapbox://wodacooper.va_transit_isochrones",
+        "source_layer": "hello_world",
+        "layout": {
+            "visibility": "none"
+        },
+        "visible": false,
+           "fill": {
+            "fill-color": [
+                    "#ff55ff"
+                ],
+            "fill-opacity": 
+                [
+                    0.65
+                ]
+                
+        },
+        "legend": [
+            [
+                "Transit Zones",
+                "#ff55ff"
+            ]
+        ]
     },
     "va_26": {
         "name": "Virginia 2026",
