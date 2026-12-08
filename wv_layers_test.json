@@ -33,6 +33,65 @@
             ]
         }
     },
+    "railroads": {
+        "name": "Railroad Crossings",
+        "source_id": "fra_railroad",
+        "url": "mapbox://wodacooper.railroad_crossings_110226",
+        "source_layer": "hello_world",
+        "layout": {
+            "visibility": "none"
+        },
+        "visible": false,
+        "perm_filters":[["==","STATEFP","54"]],
+        "circle": {
+            "circle-radius": 5,
+            "circle-stroke-color": "#ffffff",
+            "circle-stroke-width": 1,
+            "circle-color": "#CF4446"
+        },
+        "legend": [
+            ["Railroad Crossing", 
+            "#CF4446"]
+        ],
+        
+        "hover": {
+            "total_day_trains": [true,""],
+            "total_night_trains":[true,""],
+            "total_switch_trains":[true,""],
+            "total_transit_trains": [true,""],
+            "one_per_day":[true,""],
+            "bells_count": [true,""],
+            "wayside_horn_yes":[true,""]
+        },
+
+        "click":{
+            "total_day_trains": [true,""],
+            "total_night_trains":[true,""],
+            "total_switch_trains":[true,""],
+            "total_transit_trains": [true,""],
+            "one_per_day":[true,""],
+            "bells_count": [true,""],
+            "wayside_horn_yes":[true,""],
+            "num_trains_per_week":[true,""],
+            "year_count_data":[true,""],
+            "max_timetable_speed":[true,""],
+            "typical_speed_low":[true,""],
+            "typical_speed_high":[true,""],
+            "count_main": [true,""],
+            "at_grade":[true,""],
+            "RR_under":[true,""],
+            "RR_over":[true,""],
+            "train_freight":[true,""],
+            "train_intercity_passenger":[true,""],
+            "train_commuter": [true,""],
+            "train_transit":[true,""],
+            "train_shared_use_transit":[true,""],
+            "train_tourist_other":[true,""],
+            "track_signaled_yes":[true,""],
+            "track_signaled_no":[true,""],
+            "wayside_horn_no": [true,""]
+        }
+    },
     "cities": {
         "name": "Cities",
         "source_id": "places",
@@ -56,25 +115,24 @@
         "hover": {"NAMELSAD": [true, "City"]}
     },
     "qct_dda": {
-        "name": "2026 QCT/DDAs",
-        "source_id": "qct_dda_26_source",
-        "url": "mapbox://wodacooper.qct_dda_26",
+        "name": "2027 QCT/DDAs",
+        "source_id": "qct_dda_27",
+        "url": "mapbox://wodacooper.qct_dda_27",
         "source_layer": "hello_world",
         "layout": {
             "visibility": "none"
         },
         "visible": false,
-        "perm_filters":[["==","state", 54]],
-
-        "fill": {
+        "perm_filters":[["==","state","54"]],
+           "fill": {
             "fill-color": [
                     "match",
                     ["get", "zone"],
-                    "qct_only",
+                    "QCT_only",
                     "#ffffff",
-                    "dda_only",
+                    "DDA_only",
                     "#a0a0a0",
-                    "both",
+                    "QCT and DDA",
                     "#ffa500",
                     "#000000"
                 ],
@@ -82,7 +140,7 @@
                 [
                     "match",
                     ["get", "zone"],
-                    "neither",
+                    "Neither",
                     0,
                     0.65
                 ]
@@ -104,177 +162,141 @@
         ],
         "click":{
             "zone":[true,""],
-            "VLIL_60%":[true,""],
             "FMR":[true,""],
-            "Rent_Limit":[true,""]
+            "Rent Limit":[true,""],
+            "VLIL":[true,""]
+            
         },
         "hover": {
-            "zone": [
-                true,
-                ""
-            ]
+            "zone": [true,""],
+            "FMR":[true,""],
+            "Rent Limit":[true,""]
         }
+        
     },
-    "new_supply_2025": {
-   "name": "New Supply 2025",
-   "source_id": "wv_25_source",
-   "url": "mapbox://wodacooper.wv_25",
-   "source_layer": "hello_world",
-   "layout": {
-       "visibility": "visible"
-   },
-   "visible": true,
-    "fill": {
-        "fill-color": [
-            "step",
-            [
-                "get",
-                "Total New Supply Points"
+        "new_supply": {
+        "name": "New Supply Location Score",
+        "source_id": "wv_scores",
+        "url": "mapbox://wodacooper.wv_120426",
+        "source_layer": "hello_world",
+        "layout": {"visibility": "visible"},
+        "visible": true,
+        "fill": {
+            "fill-color": [
+                "step", ["get", "score"],
+                "#9e9e9e",
+                95,  "#4B4C4E",
+                100, "#7C3A14",
+                105, "#0000ff",
+                110, "#9207fc",
+                115, "#ff0000",
+                120, "#fe8103",
+                125, "#ffff00",
+                130, "#ff00ff",
+                135, "#00ff00",
+                140, "#00ffff"
             ],
-            "#ffffff",
-            95,
-            "#70534e",
-            100,
-            "#346b36",
-            105,
-            "#0000ff",
-            110,
-            "#9207fc",
-            115,
-            "#ff0000",
-            120,
-            "#fe8103",
-            125,
-            "#ffff00",
-            130,
-            "#ff00ff",
-            135,
-            "#00ff00",
-            140,
-            "#00ffff"
-        ],
-        "fill-opacity": 0.6
+            "fill-opacity": 0.6
+        },
+        "cat_filters": {"county": "County"},
+        "num_filters": {"score": "Score"},
+        "legend": [["140-147", "#00ffff"], ["135-139", "#00ff00"], ["130-134", "#ff00ff"], ["125-129", "#ffff00"], ["120-124", "#fe8103"], ["115-119", "#ff0000"], ["110-114", "#9207fc"], ["105-109", "#0000ff"], ["100-104", "#7C3A14"], ["95-99", "#4B4C4E"], ["<95", "#9e9e9e"]],
+        "hover": {
+            "score":  [true, "Location Score (New Supply)"],
+            "county": [true, "County"],
+            "city":   [true, "City"]
+        },
+        "click": {
+            "score":                [true, "Total Location Score - New Supply (max 175)"],
+            "county":               [true, "County"],
+            "city":                 [true, "City"],
+            "tract_num":            [true, "Census Tract"],
+            "GEOID":                [true, "Tract GEOID"],
+            "new_supply_total_pts": [true, "Tract Points, Criteria 1-4 & 6 (max 150)"],
+            "lihtc_unit_prod_pct":  [true, "1. LIHTCP Unit Production % (County)"],
+            "lihtc_unit_prod_pts":  [true, "1. LIHTCP Unit Production Points (max 30)"],
+            "median_hh_income":     [true, "2. Median Household Income (County)"],
+            "median_hh_income_pts": [true, "2. Median Household Income Points (max 20)"],
+            "rent_burden_pct":      [true, "3. Gross Rent >= 30% of Income (County)"],
+            "rent_burden_pts":      [true, "3. Rent Burden Points (max 20)"],
+            "rental_vacancy_pct":   [true, "4. Rental Vacancy Rate (County)"],
+            "rental_vacancy_pts":   [true, "4. Rental Vacancy Points (max 20)"],
+            "unmet_rank":           [true, "5. Un-Met Housing Need County Rank"],
+            "unmet_pts_new":        [true, "5. Un-Met Housing Need Points (max 25)"],
+            "owner_occupied_pct":   [true, "6a. Owner-Occupied % (Tract)"],
+            "owner_occupied_pts":   [true, "6a. Owner-Occupied Points (max 10)"],
+            "overcrowding_pct":     [true, "6b. 1.01+ Occupants per Room % (Tract)"],
+            "overcrowding_pts":     [true, "6b. Overcrowding Points (max 10)"],
+            "poverty_pct":          [true, "6c. Below Poverty Level % (Tract)"],
+            "poverty_pts":          [true, "6c. Poverty Points (max 10)"],
+            "snap_pct":             [true, "6d. Public Assistance/SNAP % (Tract)"],
+            "snap_pts":             [true, "6d. SNAP Points (max 10)"],
+            "unemployment_pct":     [true, "6e. Unemployment Rate, Age 20-64 (Tract)"],
+            "unemployment_pts":     [true, "6e. Unemployment Points (max 10)"],
+            "bachelors_pct":        [true, "6f. Bachelor's Degree or Higher, Age 25+ (Tract)"],
+            "bachelors_pts":        [true, "6f. Bachelor's Degree Points (max 10)"]
+        },
+        "cat_filter_vals": {
+            "county": ["Barbour","Berkeley","Boone","Braxton","Brooke","Cabell","Calhoun","Clay","Doddridge","Fayette","Gilmer","Grant","Greenbrier","Hampshire","Hancock","Hardy","Harrison","Jackson","Jefferson","Kanawha","Lewis","Lincoln","Logan","McDowell","Marion","Marshall","Mason","Mercer","Mineral","Mingo","Monongalia","Monroe","Morgan","Nicholas","Ohio","Pendleton","Pleasants","Pocahontas","Preston","Putnam","Raleigh","Randolph","Ritchie","Roane","Summers","Taylor","Tucker","Tyler","Upshur","Wayne","Webster","Wetzel","Wirt","Wood","Wyoming"]
+        },
+        "num_filter_vals": {"score": [66, 147]}
     },
-    "cat_filters": {
-        "Pool": "",
-        "QCT": "QCT"
-    },
-    "num_filters": {
-        "Total New Supply Points": ""
-    },
-    "legend": [["140-146", "#00ffff"], ["135-139", "#00ff00"], ["130-134", "#ff00ff"], ["125-129", "#ffff00"], ["120-124", "#fe8103"], ["115-119", "#ff0000"], ["110-114", "#9207fc"], ["105-109", "#0000ff"], ["100-104", "#346b36"], ["95-99", "#70534e"], ["<95", "#ffffff"]],
-    "hover": {
-        "Pool": [
-            true,
-            ""
-        ],
-        "County": [
-            true,
-            ""
-        ],
-        "Total New Supply Points": [
-            true,
-            ""
-        ],
-        "Score Note": [
-            true,
-            ""
-        ]
-    },
-    "click": {
-        "Pool":[true,""],"County":[true,""],"QCT":[true,""],"Total New Supply Points":[true,""],"Score Note":[true,""],"Total Existing Low-Income Housing Points":[true,""],"LIHTCP Production Points":[true,""],"LIHTCP Unit Production Percent":[true,""],"Income Points":[true,""],"Median Income":[true,""],"Rent Burden Points":[true,""],"Rent Burden Percentage":[true,""],"Vacancy Points":[true,""],"Rental Vacancy Rate":[true,""],"Owner Occupied Points":[true,""],"Owner Occupied Percent":[true,""],"Overcrowded Points":[true,""],"Overcrowded Percent":[true,""],"Poverty Points":[true,""],"Poverty Rate":[true,""],"Food Stamps Points":[true,""],"Food Stamps Percent":[true,""],"Unemployment Points":[true,""],"Unemployment Rate":[true,""],"Bachelor Degree Points":[true,""],"Bachelor Degree Rate":[true,""],"Unmet GO Points":[true,""],"Unmet GO County Rank":[true,""],"Unmet GO Need":[true,""],"Unmet Senior Points":[true,""],"Unmet Senior County Rank":[true,""],"Unmet Senior Need":[true,""]
-            },
-    "cat_filter_vals": {
-        "Pool": ["Non-Rural","Rural"],
-        "QCT": ["1.0", "0.0"]
-    },
-    "num_filter_vals": {
-        "Total New Supply Points": [
-            76.0,
-            146.0
-        ]
-    }
-    },
-    "test": {
-   "name": "New Supply Test",
-   "source_id": "wv_test",
-   "url": "mapbox://wodacooper.wv_25",
-   "source_layer": "hello_world",
-   "layout": {
-       "visibility": "none"
-   },
-   "visible": false,
-    "fill": {
-        "fill-color": [
-            "step",
-            [
-                "get",
-                "Total New Supply Points"
+    "existing_lih": {
+        "name": "Existing Low-Income Housing Location Score",
+        "source_id": "wv_scores",
+        "url": "mapbox://wodacooper.wv_120426",
+        "source_layer": "hello_world",
+        "layout": {"visibility": "none"},
+        "visible": false,
+        "fill": {
+            "fill-color": [
+                "step", ["get", "score_existing"],
+                "#9e9e9e",
+                47.5, "#4B4C4E",
+                50,   "#7C3A14",
+                52.5, "#0000ff",
+                55,   "#9207fc",
+                57.5, "#ff0000",
+                60,   "#fe8103",
+                62.5, "#ffff00",
+                65,   "#ff00ff",
+                67.5, "#00ff00",
+                70,   "#00ffff"
             ],
-            "#9e9e9e",
-            95,
-            "#4B4C4E",
-            100,
-            "#7C3A14",
-            105,
-            "#0000ff",
-            110,
-            "#9207fc",
-            115,
-            "#ff0000",
-            120,
-            "#fe8103",
-            125,
-            "#ffff00",
-            130,
-            "#ff00ff",
-            135,
-            "#00ff00",
-            140,
-            "#00ffff"
-        ],
-        "fill-opacity": 0.6
-    },
-    "cat_filters": {
-        "Pool": "",
-        "QCT": "QCT"
-    },
-    "num_filters": {
-        "Total New Supply Points": ""
-    },
-    "legend": [["140-146", "#00ffff"], ["135-139", "#00ff00"], ["130-134", "#ff00ff"], ["125-129", "#ffff00"], ["120-124", "#fe8103"], ["115-119", "#ff0000"], ["110-114", "#9207fc"], ["105-109", "#0000ff"], ["100-104", "#7C3A14"], ["95-99", "#4B4C4E"], ["<95", "#9e9e9e "]],
-    "hover": {
-        "Total New Supply Points": [
-            true,
-            ""
-        ],
-        "Score Note": [
-            true,
-            ""
-        ],
-        "Pool": [
-            true,
-            ""
-        ],
-        "County": [
-            true,
-            ""
-        ]
-    },
-    "click": {
-        "Total New Supply Points":[true,""],"Score Note":[true,""], "Pool":[true,""],"County":[true,""],"QCT":[true,""],"Total Existing Low-Income Housing Points":[true,""],"LIHTCP Production Points":[true,""],"LIHTCP Unit Production Percent":[true,""],"Income Points":[true,""],"Median Income":[true,""],"Rent Burden Points":[true,""],"Rent Burden Percentage":[true,""],"Vacancy Points":[true,""],"Rental Vacancy Rate":[true,""],"Owner Occupied Points":[true,""],"Owner Occupied Percent":[true,""],"Overcrowded Points":[true,""],"Overcrowded Percent":[true,""],"Poverty Points":[true,""],"Poverty Rate":[true,""],"Food Stamps Points":[true,""],"Food Stamps Percent":[true,""],"Unemployment Points":[true,""],"Unemployment Rate":[true,""],"Bachelor Degree Points":[true,""],"Bachelor Degree Rate":[true,""],"Unmet GO Points":[true,""],"Unmet GO County Rank":[true,""],"Unmet GO Need":[true,""],"Unmet Senior Points":[true,""],"Unmet Senior County Rank":[true,""],"Unmet Senior Need":[true,""]
-            },
-    "cat_filter_vals": {
-        "Pool": ["Non-Rural","Rural"],
-        "QCT": ["1.0", "0.0"]
-    },
-    "num_filter_vals": {
-        "Total New Supply Points": [
-            76.0,
-            146.0
-        ]
+            "fill-opacity": 0.6
+        },
+        "cat_filters": {"county": "County"},
+        "num_filters": {"score_existing": "Score"},
+        "legend": [["70-71", "#00ffff"], ["67.5-69.5", "#00ff00"], ["65-67", "#ff00ff"], ["62.5-64.5", "#ffff00"], ["60-62", "#fe8103"], ["57.5-59.5", "#ff0000"], ["55-57", "#9207fc"], ["52.5-54.5", "#0000ff"], ["50-52", "#7C3A14"], ["47.5-49.5", "#4B4C4E"], ["<47.5", "#9e9e9e"]],
+        "hover": {
+            "score_existing": [true, "Location Score (Existing LIH)"],
+            "county":         [true, "County"],
+            "city":           [true, "City"]
+        },
+        "click": {
+            "score_existing":         [true, "Total Location Score - Existing LIH (max 85)"],
+            "county":                 [true, "County"],
+            "city":                   [true, "City"],
+            "tract_num":              [true, "Census Tract"],
+            "GEOID":                  [true, "Tract GEOID"],
+            "existing_lih_total_pts": [true, "Tract Points, Criteria 1-4 & 6 (max 75)"],
+            "lihtc_unit_prod_pct":    [true, "1. LIHTCP Unit Production % (County)"],
+            "median_hh_income":       [true, "2. Median Household Income (County)"],
+            "rent_burden_pct":        [true, "3. Gross Rent >= 30% of Income (County)"],
+            "rental_vacancy_pct":     [true, "4. Rental Vacancy Rate (County)"],
+            "unmet_rank":             [true, "5. Un-Met Housing Need County Rank"],
+            "unmet_pts_existing":     [true, "5. Un-Met Housing Need Points (max 10)"],
+            "owner_occupied_pct":     [true, "6a. Owner-Occupied % (Tract)"],
+            "overcrowding_pct":       [true, "6b. 1.01+ Occupants per Room % (Tract)"],
+            "poverty_pct":            [true, "6c. Below Poverty Level % (Tract)"],
+            "snap_pct":               [true, "6d. Public Assistance/SNAP % (Tract)"],
+            "unemployment_pct":       [true, "6e. Unemployment Rate, Age 20-64 (Tract)"],
+            "bachelors_pct":          [true, "6f. Bachelor's Degree or Higher, Age 25+ (Tract)"]
+        },
+        "cat_filter_vals": {
+            "county": ["Barbour","Berkeley","Boone","Braxton","Brooke","Cabell","Calhoun","Clay","Doddridge","Fayette","Gilmer","Grant","Greenbrier","Hampshire","Hancock","Hardy","Harrison","Jackson","Jefferson","Kanawha","Lewis","Lincoln","Logan","McDowell","Marion","Marshall","Mason","Mercer","Mineral","Mingo","Monongalia","Monroe","Morgan","Nicholas","Ohio","Pendleton","Pleasants","Pocahontas","Preston","Putnam","Raleigh","Randolph","Ritchie","Roane","Summers","Taylor","Tucker","Tyler","Upshur","Wayne","Webster","Wetzel","Wirt","Wood","Wyoming"]
+        },
+        "num_filter_vals": {"score_existing": [33, 71]}
+            }
     }
-    }
-}
-
-
+    
