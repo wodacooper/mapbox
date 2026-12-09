@@ -2057,8 +2057,8 @@
     },
     "revit_test": {
         "name": "Revit Test 2027",
-        "source_id": "ga_test_2027",
-        "url": "mapbox://wodacooper.ga_26_092826",
+        "source_id": "ga_27",
+        "url": "mapbox://wodacooper.ga_27",
         "source_layer": "hello_world",
         "layout": {
             "visibility": "none"
@@ -4023,8 +4023,8 @@
     },
     "stable_test": {
         "name": "Stable Test 2027",
-        "source_id": "ga_test_27",
-        "url": "mapbox://wodacooper.ga_26_092826",
+        "source_id": "ga_27",
+        "url": "mapbox://wodacooper.ga_27",
         "source_layer": "hello_world",
         "layout": {
             "visibility": "none"
