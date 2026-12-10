@@ -198,8 +198,7 @@
             ],
             "fill-opacity": 0.6
         },
-        "cat_filters": {"county": "County", "qct": "QCT"},
-        "num_filters": {"score": "Score"},
+        "cat_filters": {"county": "County", "pool": "Pool", "qct": "QCT"},        "num_filters": {"score": "Score"},
         "legend": [["145-147", "#00ffff"], ["142-144", "#00ff00"], ["139-141", "#ff00ff"], ["136-138", "#ffff00"], ["133-135", "#fe8103"], ["130-132", "#ff0000"], ["125-129", "#9207fc"], ["120-124", "#0000ff"], ["115-119", "#7C3A14"], ["111-114", "#4B4C4E"], ["110 and below", "#9e9e9e"]],
         "hover": {
             "score":  [true, "Location Score (New Supply)"],
@@ -275,6 +274,7 @@
             "score_existing": [true, "Location Score (Existing LIH)"],
             "county":         [true, "County"],
             "city":           [true, "City"],
+            "pool":           [true, "Pool"],
             "qct":            [true, "QCT"]
         },
         "click": {
@@ -283,6 +283,7 @@
             "city":                   [true, "City"],
             "tract_num":              [true, "Census Tract"],
             "GEOID":                  [true, "Tract GEOID"],
+            "pool":                   [true, "Pool (USDA RD Eligibility)"],
             "qct":                    [true, "Qualified Census Tract (QCT)"],
             "existing_lih_total_pts": [true, "Tract Points, Criteria 1-4 & 6 (max 75)"],
             "lihtc_unit_prod_pct":    [true, "1. LIHTCP Unit Production % (County)"],
@@ -300,6 +301,7 @@
         },
         "cat_filter_vals": {
             "county": ["Barbour","Berkeley","Boone","Braxton","Brooke","Cabell","Calhoun","Clay","Doddridge","Fayette","Gilmer","Grant","Greenbrier","Hampshire","Hancock","Hardy","Harrison","Jackson","Jefferson","Kanawha","Lewis","Lincoln","Logan","McDowell","Marion","Marshall","Mason","Mercer","Mineral","Mingo","Monongalia","Monroe","Morgan","Nicholas","Ohio","Pendleton","Pleasants","Pocahontas","Preston","Putnam","Raleigh","Randolph","Ritchie","Roane","Summers","Taylor","Tucker","Tyler","Upshur","Wayne","Webster","Wetzel","Wirt","Wood","Wyoming"],
+            "pool": ["Rural", "Non-Rural"],
             "qct": ["QCT", "Not QCT"]
         },
         "num_filter_vals": {"score_existing": [33, 71]}
