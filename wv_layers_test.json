@@ -177,7 +177,7 @@
            "new_supply": {
         "name": "New Supply Location Score",
         "source_id": "wv_scores",
-        "url": "mapbox://wodacooper.wv_120426",
+        "url": "mapbox://wodacooper.wv_121126",
         "source_layer": "hello_world",
         "layout": {"visibility": "visible"},
         "visible": true,
@@ -249,7 +249,7 @@
     "existing_lih": {
         "name": "Existing Low-Income Housing Location Score",
         "source_id": "wv_scores",
-        "url": "mapbox://wodacooper.wv_120426",
+        "url": "mapbox://wodacooper.wv_121126",
         "source_layer": "hello_world",
         "layout": {"visibility": "none"},
         "visible": false,
