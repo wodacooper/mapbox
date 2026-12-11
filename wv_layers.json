@@ -33,6 +33,51 @@
             ]
         }
     },
+
+    "schools": {
+        "name": "Schools 2025",
+        "source_id": "wv_schools",
+        "url": "mapbox://wodacooper.wv_schools",
+        "source_layer": "hello_world",
+        "layout": {"visibility": "none"},
+        "visible": false,
+        "circle": {
+            "circle-radius": 6,
+            "circle-stroke-color": "#000000",
+            "circle-stroke-width": 1,
+            "circle-color": [
+                "match", ["get", "level"],
+                "Primary", "#fdd0a2",
+                "Elementary", "#fd8d3c",
+                "Middle", "#d94801",
+                "High", "#7f2704",
+                "#bdbdbd"
+            ]
+        },
+        "cat_filters": {"level": "School Level"},
+        "cat_filter_vals": {
+            "level": ["Primary", "Elementary", "Middle", "High"]
+        },
+        "legend": [["Primary (K-2)", "#fdd0a2"], ["Elementary", "#fd8d3c"], ["Middle", "#d94801"], ["High", "#7f2704"]],
+        "hover": {
+            "school_name": [true, "School"],
+            "level":       [true, "Level"]
+        },
+        "click": {
+            "school_name":      [true, "School"],
+            "level":            [true, "Level"],
+            "county":           [true, "County"],
+            "city":             [true, "City"],
+            "ela_proficiency":  [true, "ELA Proficiency (2025)"],
+            "math_proficiency": [true, "Math Proficiency (2025)"],
+            "chronic_absence":  [true, "Chronic Absence (2025)"],
+            "grad_rate_4yr":    [true, "4-Year Graduation Rate"],
+            "title_1":          [true, "Title I"],
+            "wvde_id":          [true, "WVDE District-School Code"],
+            "NCESSCH":          [true, "NCES School ID"]
+        }
+    },
+    
     "railroads": {
         "name": "Railroad Crossings",
         "source_id": "fra_railroad",
@@ -175,7 +220,7 @@
         
     },
            "new_supply": {
-        "name": "New Supply Score",
+        "name": "New Supply Location Score",
         "source_id": "wv_scores",
         "url": "mapbox://wodacooper.wv_121126",
         "source_layer": "hello_world",
@@ -247,7 +292,7 @@
         "num_filter_vals": {"score": [66, 147]}
     },
     "existing_lih": {
-        "name": "Existing Low-Income Housing Score",
+        "name": "Existing Low-Income Housing Location Score",
         "source_id": "wv_scores",
         "url": "mapbox://wodacooper.wv_121126",
         "source_layer": "hello_world",
