@@ -18,7 +18,7 @@
     },
     "schools": {
         "name": "Schools (QAP Grade / Level)",
-        "source_id": "wv_schools",
+        "source_id": "wv_schools_v2",
         "url": "mapbox://wodacooper.wv_schools",
         "source_layer": "hello_world",
         "layout": {"visibility": "none"},
