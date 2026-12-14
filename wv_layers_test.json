@@ -77,6 +77,45 @@
             "NCESSCH":          [true, "NCES School ID"]
         }
     },
+
+    "transit_stops": {
+        "name": "Transit Stops",
+        "source_id": "wv_transit_stops",
+        "url": "mapbox://wodacooper.wv_transit_stops",
+        "source_layer": "hello_world",
+        "layout": {"visibility": "none"},
+        "visible": false,
+        "circle": {
+            "circle-radius": 5,
+            "circle-stroke-color": "#ffffff",
+            "circle-stroke-width": 1,
+            "circle-color": [
+                "match", ["get", "type"],
+                "Bus stop", "#1f9e3a",
+                "Bus station", "#0b5d1e",
+                "Train station", "#6a3d9a",
+                "#17becf"
+            ]
+        },
+        "cat_filters": {"type": "Stop Type"},
+        "cat_filter_vals": {
+            "type": ["Bus stop", "Bus station", "Train station", "Transit station", "Transit stop"]
+        },
+        "legend": [["Bus Stop", "#1f9e3a"], ["Bus Station", "#0b5d1e"], ["Train Station", "#6a3d9a"], ["Other Transit", "#17becf"]],
+        "hover": {
+            "name":   [true, "Stop"],
+            "type":   [true, "Type"],
+            "routes": [true, "Routes"]
+        },
+        "click": {
+            "name":       [true, "Stop"],
+            "type":       [true, "Type"],
+            "address":    [true, "Address"],
+            "routes":     [true, "Routes"],
+            "num_routes": [true, "Number of Routes"],
+            "xlink":      [true, "Website"]
+        }
+    },
     
     "railroads": {
         "name": "Railroad Crossings",
