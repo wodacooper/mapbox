@@ -16,10 +16,10 @@
         "click": {"District": [true, ""]},
         "hover": {"District": [true, ""]}
     },
-    "schools": {
+       "schools": {
         "name": "Schools (QAP Grade / Level)",
-        "source_id": "wv_schools_v3",
-        "url": "mapbox://wodacooper.wv_schools_v3",
+        "source_id": "wv_schools_v4",
+        "url": "mapbox://wodacooper.wv_schools_v4",
         "source_layer": "hello_world",
         "layout": {"visibility": "none"},
         "visible": false,
@@ -35,15 +35,13 @@
                 "#bdbdbd"
             ],
             "circle-stroke-color": [
-                "match", ["downcase", ["to-string", ["get", "level"]]],
-                "primary", "#ffffff",
-                "elementary", "#00ffff",
-                "middle school", "#ff00ff",
-                "middle", "#ff00ff",
-                "high school", "#ff0000",
-                "high", "#ff0000",
-                "secondary", "#ff0000",
-                "#000000"
+                "case",
+                ["in", "high", ["downcase", ["to-string", ["get", "level"]]]], "#000000",
+                ["in", "secondary", ["downcase", ["to-string", ["get", "level"]]]], "#000000",
+                ["in", "middle", ["downcase", ["to-string", ["get", "level"]]]], "#762a83",
+                ["in", "elementary", ["downcase", ["to-string", ["get", "level"]]]], "#2166ac",
+                ["in", "primary", ["downcase", ["to-string", ["get", "level"]]]], "#ffffff",
+                "#bdbdbd"
             ]
         },
         "cat_filters": {"grade": "Grade", "level": "School Level"},
@@ -54,8 +52,8 @@
         "legend": [
             ["Grade A (fill)", "#1a9850"], ["Grade B (fill)", "#91cf60"], ["Grade C (fill)", "#fee08b"],
             ["Grade D (fill)", "#fc8d59"], ["No Grade (fill)", "#bdbdbd"],
-            ["Primary (outline)", "#ffffff"], ["Elementary (outline)", "#00ffff"],
-            ["Middle School (outline)", "#ff00ff"], ["High School (outline)", "#ff0000"]
+            ["Primary (outline)", "#ffffff"], ["Elementary (outline)", "#2166ac"],
+            ["Middle School (outline)", "#762a83"], ["High School (outline)", "#000000"]
         ],
         "hover": {
             "school_name": [true, "School"],
@@ -64,7 +62,7 @@
         },
         "click": {
             "school_name":      [true, "School"],
-            "grade":            [true, "QAP School Grade"],
+            "grade":            [true, "QAP School Grade (2025-26 Fund list)"],
             "level":            [true, "Level"],
             "county":           [true, "County"],
             "city":             [true, "City"],
