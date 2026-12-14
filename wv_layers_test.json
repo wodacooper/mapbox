@@ -35,7 +35,7 @@
     },
 
     "schools": {
-        "name": "Schools (2025 Balanced Scorecard)",
+        "name": "Schools (QAP Grade / Level)",
         "source_id": "wv_schools",
         "url": "mapbox://wodacooper.wv_schools",
         "source_layer": "hello_world",
@@ -43,17 +43,55 @@
         "visible": false,
         "circle": {
             "circle-radius": 6,
-            "circle-stroke-color": "#000000",
-            "circle-stroke-width": 1,
+            "circle-stroke-width": 3,
             "circle-color": [
+                "match", ["get", "grade"],
+                "A", "#1a9850",
+                "B", "#91cf60",
+                "C", "#fee08b",
+                "D", "#fc8d59",
+                "#bdbdbd"
+            ],
+            "circle-stroke-color": [
                 "match", ["get", "level"],
-                "Primary", "#fdd0a2",
-                "Elementary", "#fd8d3c",
-                "Middle", "#d94801",
-                "High", "#7f2704",
+                "Primary", "#ffffff",
+                "Elementary", "#2166ac",
+                "Middle", "#762a83",
+                "High", "#000000",
                 "#bdbdbd"
             ]
         },
+        "cat_filters": {"grade": "Grade", "level": "School Level"},
+        "cat_filter_vals": {
+            "grade": ["A", "B", "C", "D", "No Grade"],
+            "level": ["Primary", "Elementary", "Middle", "High"]
+        },
+        "legend": [
+            ["Grade A (fill)", "#1a9850"], ["Grade B (fill)", "#91cf60"], ["Grade C (fill)", "#fee08b"],
+            ["Grade D (fill)", "#fc8d59"], ["No Grade (fill)", "#bdbdbd"],
+            ["Primary (outline)", "#ffffff"], ["Elementary (outline)", "#2166ac"],
+            ["Middle (outline)", "#762a83"], ["High (outline)", "#000000"]
+        ],
+        "hover": {
+            "school_name": [true, "School"],
+            "grade":       [true, "Grade"],
+            "level":       [true, "Level"]
+        },
+        "click": {
+            "school_name":      [true, "School"],
+            "grade":            [true, "QAP School Grade (prior-year Fund list)"],
+            "level":            [true, "Level"],
+            "county":           [true, "County"],
+            "city":             [true, "City"],
+            "ela_proficiency":  [true, "ELA Proficiency (2025)"],
+            "math_proficiency": [true, "Math Proficiency (2025)"],
+            "chronic_absence":  [true, "Chronic Absence (2025)"],
+            "grad_rate_4yr":    [true, "4-Year Graduation Rate"],
+            "title_1":          [true, "Title I"],
+            "wvde_id":          [true, "WVDE District-School Code"],
+            "NCESSCH":          [true, "NCES School ID"]
+        }
+    },
         "cat_filters": {"level": "School Level"},
         "cat_filter_vals": {
             "level": ["Primary", "Elementary", "Middle", "High"]
