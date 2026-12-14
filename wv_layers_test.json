@@ -99,9 +99,9 @@
         },
         "cat_filters": {"type": "Stop Type"},
         "cat_filter_vals": {
-            "type": ["Bus stop", "Bus station", "Train station", "Transit station", "Transit stop"]
+            "type": ["Bus stop", "Bus station", "Train station"]
         },
-        "legend": [["Bus Stop", "#1f9e3a"], ["Bus Station", "#0b5d1e"], ["Train Station", "#6a3d9a"], ["Other Transit", "#17becf"]],
+        "legend": [["Bus Stop", "#1f9e3a"], ["Bus Station", "#0b5d1e"], ["Train Station", "#6a3d9a"]],       
         "hover": {
             "name":   [true, "Stop"],
             "type":   [true, "Type"],
