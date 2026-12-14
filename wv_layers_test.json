@@ -35,12 +35,12 @@
                 "#bdbdbd"
             ],
             "circle-stroke-color": [
-                "match", ["get", "level"],
-                "Primary", "#ffffff",
-                "Elementary", "#2166ac",
-                "Middle School", "#762a83",
-                "High School", "#000000",
-                "#bdbdbd"
+                "match", ["downcase", ["to-string", ["get", "level"]]],
+                "primary", "#ffffff",
+                "elementary", "#00ffff",
+                "middle school", "#ff00ff",
+                "high school", "#ff0000",
+                "#000000"
             ]
         },
         "cat_filters": {"grade": "Grade", "level": "School Level"},
