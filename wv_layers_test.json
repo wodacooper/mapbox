@@ -4,9 +4,7 @@
         "source_id": "build_wv_source",
         "url": "mapbox://wodacooper.build_wv",
         "source_layer": "hello_world",
-        "layout": {
-            "visibility": "none"
-        },
+        "layout": {"visibility": "none"},
         "visible": false,
         "circle": {
             "circle-radius": 7,
@@ -14,26 +12,10 @@
             "circle-stroke-width": 2,
             "circle-color": "#7dbff5"
         },
-        "legend": [
-            [
-                "sites",
-                "#7dbff5"
-            ]
-        ],
-        "click": {
-            "District": [
-                true,
-                ""
-            ]
-        },
-        "hover": {
-            "District": [
-                true,
-                ""
-            ]
-        }
+        "legend": [["sites", "#7dbff5"]],
+        "click": {"District": [true, ""]},
+        "hover": {"District": [true, ""]}
     },
-
     "schools": {
         "name": "Schools (QAP Grade / Level)",
         "source_id": "wv_schools",
@@ -92,30 +74,6 @@
             "NCESSCH":          [true, "NCES School ID"]
         }
     },
-        "cat_filters": {"level": "School Level"},
-        "cat_filter_vals": {
-            "level": ["Primary", "Elementary", "Middle", "High"]
-        },
-        "legend": [["Primary (K-2)", "#fdd0a2"], ["Elementary", "#fd8d3c"], ["Middle", "#d94801"], ["High", "#7f2704"]],
-        "hover": {
-            "school_name": [true, "School"],
-            "level":       [true, "Level"]
-        },
-        "click": {
-            "school_name":      [true, "School"],
-            "level":            [true, "Level"],
-            "county":           [true, "County"],
-            "city":             [true, "City"],
-            "ela_proficiency":  [true, "ELA Proficiency (2025)"],
-            "math_proficiency": [true, "Math Proficiency (2025)"],
-            "chronic_absence":  [true, "Chronic Absence (2025)"],
-            "grad_rate_4yr":    [true, "4-Year Graduation Rate"],
-            "title_1":          [true, "Title I"],
-            "wvde_id":          [true, "WVDE District-School Code"],
-            "NCESSCH":          [true, "NCES School ID"]
-        }
-    },
-
     "transit_stops": {
         "name": "Transit Stops",
         "source_id": "wv_transit_stops",
@@ -139,7 +97,7 @@
         "cat_filter_vals": {
             "type": ["Bus stop", "Bus station", "Train station"]
         },
-        "legend": [["Bus Stop", "#1f9e3a"], ["Bus Station", "#0b5d1e"], ["Train Station", "#6a3d9a"]],       
+        "legend": [["Bus Stop", "#1f9e3a"], ["Bus Station", "#0b5d1e"], ["Train Station", "#6a3d9a"]],
         "hover": {
             "name":   [true, "Stop"],
             "type":   [true, "Type"],
@@ -154,64 +112,56 @@
             "xlink":      [true, "Website"]
         }
     },
-    
     "railroads": {
         "name": "Railroad Crossings",
         "source_id": "fra_railroad",
         "url": "mapbox://wodacooper.railroad_crossings_110226",
         "source_layer": "hello_world",
-        "layout": {
-            "visibility": "none"
-        },
+        "layout": {"visibility": "none"},
         "visible": false,
-        "perm_filters":[["==","STATEFP","54"]],
+        "perm_filters": [["==", "STATEFP", "54"]],
         "circle": {
             "circle-radius": 5,
             "circle-stroke-color": "#ffffff",
             "circle-stroke-width": 1,
             "circle-color": "#CF4446"
         },
-        "legend": [
-            ["Railroad Crossing", 
-            "#CF4446"]
-        ],
-        
+        "legend": [["Railroad Crossing", "#CF4446"]],
         "hover": {
-            "total_day_trains": [true,""],
-            "total_night_trains":[true,""],
-            "total_switch_trains":[true,""],
-            "total_transit_trains": [true,""],
-            "one_per_day":[true,""],
-            "bells_count": [true,""],
-            "wayside_horn_yes":[true,""]
+            "total_day_trains": [true, ""],
+            "total_night_trains": [true, ""],
+            "total_switch_trains": [true, ""],
+            "total_transit_trains": [true, ""],
+            "one_per_day": [true, ""],
+            "bells_count": [true, ""],
+            "wayside_horn_yes": [true, ""]
         },
-
-        "click":{
-            "total_day_trains": [true,""],
-            "total_night_trains":[true,""],
-            "total_switch_trains":[true,""],
-            "total_transit_trains": [true,""],
-            "one_per_day":[true,""],
-            "bells_count": [true,""],
-            "wayside_horn_yes":[true,""],
-            "num_trains_per_week":[true,""],
-            "year_count_data":[true,""],
-            "max_timetable_speed":[true,""],
-            "typical_speed_low":[true,""],
-            "typical_speed_high":[true,""],
-            "count_main": [true,""],
-            "at_grade":[true,""],
-            "RR_under":[true,""],
-            "RR_over":[true,""],
-            "train_freight":[true,""],
-            "train_intercity_passenger":[true,""],
-            "train_commuter": [true,""],
-            "train_transit":[true,""],
-            "train_shared_use_transit":[true,""],
-            "train_tourist_other":[true,""],
-            "track_signaled_yes":[true,""],
-            "track_signaled_no":[true,""],
-            "wayside_horn_no": [true,""]
+        "click": {
+            "total_day_trains": [true, ""],
+            "total_night_trains": [true, ""],
+            "total_switch_trains": [true, ""],
+            "total_transit_trains": [true, ""],
+            "one_per_day": [true, ""],
+            "bells_count": [true, ""],
+            "wayside_horn_yes": [true, ""],
+            "num_trains_per_week": [true, ""],
+            "year_count_data": [true, ""],
+            "max_timetable_speed": [true, ""],
+            "typical_speed_low": [true, ""],
+            "typical_speed_high": [true, ""],
+            "count_main": [true, ""],
+            "at_grade": [true, ""],
+            "RR_under": [true, ""],
+            "RR_over": [true, ""],
+            "train_freight": [true, ""],
+            "train_intercity_passenger": [true, ""],
+            "train_commuter": [true, ""],
+            "train_transit": [true, ""],
+            "train_shared_use_transit": [true, ""],
+            "train_tourist_other": [true, ""],
+            "track_signaled_yes": [true, ""],
+            "track_signaled_no": [true, ""],
+            "wayside_horn_no": [true, ""]
         }
     },
     "cities": {
@@ -219,20 +169,13 @@
         "source_id": "places",
         "url": "mapbox://wodacooper.wv_places",
         "source_layer": "hello_world",
-        "layout": {
-            "visibility": "visible"
-        },
+        "layout": {"visibility": "visible"},
         "visible": true,
         "line": {
             "line-width": 2,
             "line-color": "#000000"
         },
-        "legend": [
-            [
-                "City Limits",
-                "#000000"
-            ]
-        ],
+        "legend": [["City Limits", "#000000"]],
         "click": {"NAMELSAD": [true, "City"]},
         "hover": {"NAMELSAD": [true, "City"]}
     },
@@ -241,62 +184,37 @@
         "source_id": "qct_dda_27",
         "url": "mapbox://wodacooper.qct_dda_27",
         "source_layer": "hello_world",
-        "layout": {
-            "visibility": "none"
-        },
+        "layout": {"visibility": "none"},
         "visible": false,
-        "perm_filters":[["==","state","54"]],
-           "fill": {
+        "perm_filters": [["==", "state", "54"]],
+        "fill": {
             "fill-color": [
-                    "match",
-                    ["get", "zone"],
-                    "QCT_only",
-                    "#ffffff",
-                    "DDA_only",
-                    "#a0a0a0",
-                    "QCT and DDA",
-                    "#ffa500",
-                    "#000000"
-                ],
-            "fill-opacity": 
-                [
-                    "match",
-                    ["get", "zone"],
-                    "Neither",
-                    0,
-                    0.65
-                ]
-                
-        },
-        "legend": [
-            [
-                "QCT and DDA",
-                "#ffa500"
+                "match", ["get", "zone"],
+                "QCT_only", "#ffffff",
+                "DDA_only", "#a0a0a0",
+                "QCT and DDA", "#ffa500",
+                "#000000"
             ],
-           [
-                "QCT",
-                "#ffffff"
-            ],
-            [
-                "DDA",
-                "#a0a0a0"
+            "fill-opacity": [
+                "match", ["get", "zone"],
+                "Neither", 0,
+                0.65
             ]
-        ],
-        "click":{
-            "zone":[true,""],
-            "FMR":[true,""],
-            "Rent Limit":[true,""],
-            "VLIL":[true,""]
-            
+        },
+        "legend": [["QCT and DDA", "#ffa500"], ["QCT", "#ffffff"], ["DDA", "#a0a0a0"]],
+        "click": {
+            "zone": [true, ""],
+            "FMR": [true, ""],
+            "Rent Limit": [true, ""],
+            "VLIL": [true, ""]
         },
         "hover": {
-            "zone": [true,""],
-            "FMR":[true,""],
-            "Rent Limit":[true,""]
+            "zone": [true, ""],
+            "FMR": [true, ""],
+            "Rent Limit": [true, ""]
         }
-        
     },
-           "new_supply": {
+    "new_supply": {
         "name": "New Supply Location Score",
         "source_id": "wv_scores",
         "url": "mapbox://wodacooper.wv_121126",
@@ -320,7 +238,8 @@
             ],
             "fill-opacity": 0.6
         },
-        "cat_filters": {"county": "County", "pool": "Pool", "qct": "QCT"},        "num_filters": {"score": "Score"},
+        "cat_filters": {"county": "County", "pool": "Pool", "qct": "QCT"},
+        "num_filters": {"score": "Score"},
         "legend": [["145-147", "#00ffff"], ["142-144", "#00ff00"], ["139-141", "#ff00ff"], ["136-138", "#ffff00"], ["133-135", "#fe8103"], ["130-132", "#ff0000"], ["125-129", "#9207fc"], ["120-124", "#0000ff"], ["115-119", "#7C3A14"], ["111-114", "#4B4C4E"], ["110 and below", "#9e9e9e"]],
         "hover": {
             "score":  [true, "Location Score (New Supply)"],
