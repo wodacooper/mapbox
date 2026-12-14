@@ -38,21 +38,21 @@
                 "match", ["get", "level"],
                 "Primary", "#ffffff",
                 "Elementary", "#2166ac",
-                "Middle", "#762a83",
-                "High", "#000000",
+                "Middle School", "#762a83",
+                "High School", "#000000",
                 "#bdbdbd"
             ]
         },
         "cat_filters": {"grade": "Grade", "level": "School Level"},
         "cat_filter_vals": {
             "grade": ["A", "B", "C", "D", "No Grade"],
-            "level": ["Primary", "Elementary", "Middle", "High"]
+            "level": ["Primary", "Elementary", "Middle School", "High School"]
         },
         "legend": [
             ["Grade A", "#1a9850"], ["Grade B", "#91cf60"], ["Grade C", "#fee08b"],
             ["Grade D", "#fc8d59"], ["No Grade", "#bdbdbd"],
             ["Primary (outline)", "#ffffff"], ["Elementary (outline)", "#2166ac"],
-            ["Middle (outline)", "#762a83"], ["High (outline)", "#000000"]
+            ["Middle School (outline)", "#762a83"], ["High School (outline)", "#000000"]
         ],
         "hover": {
             "school_name": [true, "School"],
