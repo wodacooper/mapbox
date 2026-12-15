@@ -30,9 +30,9 @@
             "circle-color": [
                 "match", ["get", "grade"],
                 "A", "#1a9850",
-                "B", "#91cf60",
-                "C", "#fee08b",
-                "D", "#fc8d59",
+                "B", "#ffff00",
+                "C", "#ff8c00",
+                "D", "#e31a1c",
                 "#bdbdbd"
             ],
             "circle-stroke-color": [
@@ -49,8 +49,8 @@
             "level": ["Elementary", "Middle School", "High School"]
         },
         "legend": [
-            ["Grade A (fill)", "#1a9850"], ["Grade B (fill)", "#91cf60"], ["Grade C (fill)", "#fee08b"],
-            ["Grade D (fill)", "#fc8d59"], ["No Grade (fill)", "#bdbdbd"],
+            ["Grade A (fill)", "#1a9850"], ["Grade B (fill)", "#ffff00"], ["Grade C (fill)", "#ff8c00"],
+            ["Grade D (fill)", "#e31a1c"], ["No Grade (fill)", "#bdbdbd"],
             ["Elementary (outline)", "#ffffff"],
             ["Middle School (outline)", "#7f7f7f"],
             ["High School (outline)", "#000000"]
