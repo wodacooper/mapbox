@@ -16,13 +16,14 @@
         "click": {"District": [true, ""]},
         "hover": {"District": [true, ""]}
     },
-       "schools": {
+    "schools": {
         "name": "Schools (QAP Grade / Level)",
-        "source_id": "wv_schools_v4",
-        "url": "mapbox://wodacooper.wv_schools_v4",
+        "source_id": "wv_schools_v5",
+        "url": "mapbox://wodacooper.wv_schools_v5",
         "source_layer": "hello_world",
         "layout": {"visibility": "none"},
         "visible": false,
+        "perm_filters": [["!=", "level", "Primary"]],
         "circle": {
             "circle-radius": 7,
             "circle-stroke-width": 3,
@@ -38,22 +39,21 @@
                 "case",
                 ["in", "high", ["downcase", ["to-string", ["get", "level"]]]], "#000000",
                 ["in", "secondary", ["downcase", ["to-string", ["get", "level"]]]], "#000000",
-                ["in", "middle", ["downcase", ["to-string", ["get", "level"]]]], "#762a83",
-                ["in", "elementary", ["downcase", ["to-string", ["get", "level"]]]], "#2166ac",
-                ["in", "primary", ["downcase", ["to-string", ["get", "level"]]]], "#ffffff",
-                "#bdbdbd"
+                ["in", "middle", ["downcase", ["to-string", ["get", "level"]]]], "#7f7f7f",
+                "#ffffff"
             ]
         },
         "cat_filters": {"grade": "Grade", "level": "School Level"},
         "cat_filter_vals": {
             "grade": ["A", "B", "C", "D", "No Grade"],
-            "level": ["Primary", "Elementary", "Middle School", "High School"]
+            "level": ["Elementary", "Middle School", "High School"]
         },
         "legend": [
             ["Grade A (fill)", "#1a9850"], ["Grade B (fill)", "#91cf60"], ["Grade C (fill)", "#fee08b"],
             ["Grade D (fill)", "#fc8d59"], ["No Grade (fill)", "#bdbdbd"],
-            ["Primary (outline)", "#ffffff"], ["Elementary (outline)", "#2166ac"],
-            ["Middle School (outline)", "#762a83"], ["High School (outline)", "#000000"]
+            ["Elementary (outline)", "#ffffff"],
+            ["Middle School (outline)", "#7f7f7f"],
+            ["High School (outline)", "#000000"]
         ],
         "hover": {
             "school_name": [true, "School"],
