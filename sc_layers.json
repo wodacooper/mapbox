@@ -44,8 +44,46 @@
         "legend": [
             ["Family", "#ff073a"],
             ["Older Persons", "#39ff14"],
-            ["2025 Projects","#ffffff"]
+            ["2025/2026 Projects","#ffffff"]
         ],
+        "click": {
+            "Development Name": [true, ""],
+            "Year": [true, ""],
+            "Address": [true, ""],
+            "Targeting": [true, "Market"],
+            "NC or Rehab": [true, ""],
+            "TEB, 9%, or 4%": [true, "app_type"]
+        }
+    },
+    "project_buffers": {
+        "name": "Past Project Radius (0.5 Mile)",
+        "source_id": "sc_past_buffer",
+        "url": "mapbox://wodacooper.sc_past_buffer",
+        "source_layer": "hello_world",
+        "layout": {
+            "visibility": "none"
+        },
+        "visible": false,
+        "line": {
+            "line-width": 2,
+            "line-color": [
+                "match",
+                ["get", "Targeting"],
+                "Older Persons",
+                "#39ff14",
+                "Older",
+                "#39ff14",
+                "Elderly",
+                "#39ff14",
+                "Family",
+                "#ff073a",
+                "#000000"
+            ]
+        },
+        "fill": {
+            "fill-color": "#a0a0a0",
+            "fill-opacity": 0.3
+        },
         "click": {
             "Development Name": [true, ""],
             "Year": [true, ""],
