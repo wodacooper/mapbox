@@ -1399,7 +1399,7 @@
         "name": "**TEST ONLY Transit Scoring 6.9.02 DO NOT USE!!",
         "source_id": "va_transit_scoring_TEST_source",
         "url": "mapbox://wodacooper.6wherk",
-        "source_layer": "hello_world",
+        "source_layer": "hello_world.zip-abazlr",
         "layout": {
             "visibility": "none"
         },
