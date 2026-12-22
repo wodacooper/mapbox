@@ -8,7 +8,13 @@
             "visibility": "none"
         },
         "visible": false,
-        "perm_filters":[["==","STATEFP","51"]],
+        "perm_filters": [
+            [
+                "==",
+                "STATEFP",
+                "51"
+            ]
+        ],
         "circle": {
             "circle-radius": 5,
             "circle-stroke-color": "#ffffff",
@@ -16,46 +22,142 @@
             "circle-color": "#CF4446"
         },
         "legend": [
-            ["Railroad Crossing", 
-            "#CF4446"]
+            [
+                "Railroad Crossing",
+                "#CF4446"
+            ]
         ],
-        
         "hover": {
-            "total_day_trains": [true,""],
-            "total_night_trains":[true,""],
-            "total_switch_trains":[true,""],
-            "total_transit_trains": [true,""],
-            "one_per_day":[true,""],
-            "bells_count": [true,""],
-            "wayside_horn_yes":[true,""]
+            "total_day_trains": [
+                true,
+                ""
+            ],
+            "total_night_trains": [
+                true,
+                ""
+            ],
+            "total_switch_trains": [
+                true,
+                ""
+            ],
+            "total_transit_trains": [
+                true,
+                ""
+            ],
+            "one_per_day": [
+                true,
+                ""
+            ],
+            "bells_count": [
+                true,
+                ""
+            ],
+            "wayside_horn_yes": [
+                true,
+                ""
+            ]
         },
-
-        "click":{
-            "total_day_trains": [true,""],
-            "total_night_trains":[true,""],
-            "total_switch_trains":[true,""],
-            "total_transit_trains": [true,""],
-            "one_per_day":[true,""],
-            "bells_count": [true,""],
-            "wayside_horn_yes":[true,""],
-            "num_trains_per_week":[true,""],
-            "year_count_data":[true,""],
-            "max_timetable_speed":[true,""],
-            "typical_speed_low":[true,""],
-            "typical_speed_high":[true,""],
-            "count_main": [true,""],
-            "at_grade":[true,""],
-            "RR_under":[true,""],
-            "RR_over":[true,""],
-            "train_freight":[true,""],
-            "train_intercity_passenger":[true,""],
-            "train_commuter": [true,""],
-            "train_transit":[true,""],
-            "train_shared_use_transit":[true,""],
-            "train_tourist_other":[true,""],
-            "track_signaled_yes":[true,""],
-            "track_signaled_no":[true,""],
-            "wayside_horn_no": [true,""]
+        "click": {
+            "total_day_trains": [
+                true,
+                ""
+            ],
+            "total_night_trains": [
+                true,
+                ""
+            ],
+            "total_switch_trains": [
+                true,
+                ""
+            ],
+            "total_transit_trains": [
+                true,
+                ""
+            ],
+            "one_per_day": [
+                true,
+                ""
+            ],
+            "bells_count": [
+                true,
+                ""
+            ],
+            "wayside_horn_yes": [
+                true,
+                ""
+            ],
+            "num_trains_per_week": [
+                true,
+                ""
+            ],
+            "year_count_data": [
+                true,
+                ""
+            ],
+            "max_timetable_speed": [
+                true,
+                ""
+            ],
+            "typical_speed_low": [
+                true,
+                ""
+            ],
+            "typical_speed_high": [
+                true,
+                ""
+            ],
+            "count_main": [
+                true,
+                ""
+            ],
+            "at_grade": [
+                true,
+                ""
+            ],
+            "RR_under": [
+                true,
+                ""
+            ],
+            "RR_over": [
+                true,
+                ""
+            ],
+            "train_freight": [
+                true,
+                ""
+            ],
+            "train_intercity_passenger": [
+                true,
+                ""
+            ],
+            "train_commuter": [
+                true,
+                ""
+            ],
+            "train_transit": [
+                true,
+                ""
+            ],
+            "train_shared_use_transit": [
+                true,
+                ""
+            ],
+            "train_tourist_other": [
+                true,
+                ""
+            ],
+            "track_signaled_yes": [
+                true,
+                ""
+            ],
+            "track_signaled_no": [
+                true,
+                ""
+            ],
+            "wayside_horn_no": [
+                true,
+                ""
+            ]
         }
     },
     "transit": {
@@ -74,22 +176,46 @@
             "circle-color": "#ffff55"
         },
         "legend": [
-            ["Transit Stops", 
-            "#ffff55"]
+            [
+                "Transit Stops",
+                "#ffff55"
+            ]
         ],
-        
         "hover": {
-            "name": [true,""],
-            "type":[true,""],
-            "address":[true,""]
+            "name": [
+                true,
+                ""
+            ],
+            "type": [
+                true,
+                ""
+            ],
+            "address": [
+                true,
+                ""
+            ]
         },
-
-        "click":{
-            "name": [true,""],
-            "type":[true,""],
-            "address":[true,""],
-            "num_routes": [true,""],
-            "xlink":[true,""]
+        "click": {
+            "name": [
+                true,
+                ""
+            ],
+            "type": [
+                true,
+                ""
+            ],
+            "address": [
+                true,
+                ""
+            ],
+            "num_routes": [
+                true,
+                ""
+            ],
+            "xlink": [
+                true,
+                ""
+            ]
         }
     },
     "qct_dda": {
@@ -101,35 +227,45 @@
             "visibility": "none"
         },
         "visible": false,
-        "perm_filters":[["==","state","51"]],
-           "fill": {
+        "perm_filters": [
+            [
+                "==",
+                "state",
+                "51"
+            ]
+        ],
+        "fill": {
             "fill-color": [
-                    "match",
-                    ["get", "zone"],
-                    "QCT_only",
-                    "#ffffff",
-                    "DDA_only",
-                    "#a0a0a0",
-                    "QCT and DDA",
-                    "#ffa500",
-                    "#000000"
-                ],
-            "fill-opacity": 
+                "match",
                 [
-                    "match",
-                    ["get", "zone"],
-                    "Neither",
-                    0,
-                    0.65
-                ]
-                
+                    "get",
+                    "zone"
+                ],
+                "QCT_only",
+                "#ffffff",
+                "DDA_only",
+                "#a0a0a0",
+                "QCT and DDA",
+                "#ffa500",
+                "#000000"
+            ],
+            "fill-opacity": [
+                "match",
+                [
+                    "get",
+                    "zone"
+                ],
+                "Neither",
+                0,
+                0.65
+            ]
         },
         "legend": [
             [
                 "QCT and DDA",
                 "#ffa500"
             ],
-           [
+            [
                 "QCT",
                 "#ffffff"
             ],
@@ -138,19 +274,38 @@
                 "#a0a0a0"
             ]
         ],
-        "click":{
-            "zone":[true,""],
-            "FMR":[true,""],
-            "Rent Limit":[true,""],
-            "VLIL":[true,""]
-            
+        "click": {
+            "zone": [
+                true,
+                ""
+            ],
+            "FMR": [
+                true,
+                ""
+            ],
+            "Rent Limit": [
+                true,
+                ""
+            ],
+            "VLIL": [
+                true,
+                ""
+            ]
         },
         "hover": {
-            "zone": [true,""],
-            "FMR":[true,""],
-            "Rent Limit":[true,""]
+            "zone": [
+                true,
+                ""
+            ],
+            "FMR": [
+                true,
+                ""
+            ],
+            "Rent Limit": [
+                true,
+                ""
+            ]
         }
-        
     },
     "cities": {
         "name": "Cities and Towns",
@@ -272,10 +427,9 @@
             "visibility": "none"
         },
         "visible": false,
-           "fill": {
+        "fill": {
             "fill-color": "#ff55ff",
             "fill-opacity": 0.65
-                
         },
         "legend": [
             [
@@ -335,7 +489,7 @@
             "pool": "",
             "County": "County/City"
         },
-        "num_filters":{
+        "num_filters": {
             "score": "Total Points"
         },
         "legend": [
@@ -595,20 +749,35 @@
         "fill": {
             "fill-color": [
                 "step",
-                ["get", "score"],
+                [
+                    "get",
+                    "score"
+                ],
                 "#f5f5f5",
-                9,  "#737373",
-                10,  "#4575b4",
-                11, "#74add1",
-                12, "#abd9e9",
-                13, "#ffffbf",
-                14, "#fee090",
-                15, "#fdae61",
-                16, "#f46d43",
-                17, "#d73027",
-                18, "#a50026",
-                19, "#7f0000",
-                20, "#4d0000"
+                9,
+                "#737373",
+                10,
+                "#4575b4",
+                11,
+                "#74add1",
+                12,
+                "#abd9e9",
+                13,
+                "#ffffbf",
+                14,
+                "#fee090",
+                15,
+                "#fdae61",
+                16,
+                "#f46d43",
+                17,
+                "#d73027",
+                18,
+                "#a50026",
+                19,
+                "#7f0000",
+                20,
+                "#4d0000"
             ],
             "fill-opacity": [
                 "step",
@@ -625,23 +794,62 @@
             "pool": "",
             "County": "County/City"
         },
-        "num_filters":{
+        "num_filters": {
             "score": "Total Points"
         },
         "legend": [
-            ["<9", "#f5f5f5"],
-            ["9","#737373"],
-            ["10", "#4575b4"],
-            ["11", "#74add1"],
-            ["12", "#abd9e9"],
-            ["13", "#ffffbf"],
-            ["14", "#fee090"],
-            ["15", "#fdae61"],
-            ["16", "#f46d43"],
-            ["17", "#d73027"],
-            ["18", "#a50026"],
-            ["19", "#7f0000"],
-            ["20", "#4d0000"]
+            [
+                "<9",
+                "#f5f5f5"
+            ],
+            [
+                "9",
+                "#737373"
+            ],
+            [
+                "10",
+                "#4575b4"
+            ],
+            [
+                "11",
+                "#74add1"
+            ],
+            [
+                "12",
+                "#abd9e9"
+            ],
+            [
+                "13",
+                "#ffffbf"
+            ],
+            [
+                "14",
+                "#fee090"
+            ],
+            [
+                "15",
+                "#fdae61"
+            ],
+            [
+                "16",
+                "#f46d43"
+            ],
+            [
+                "17",
+                "#d73027"
+            ],
+            [
+                "18",
+                "#a50026"
+            ],
+            [
+                "19",
+                "#7f0000"
+            ],
+            [
+                "20",
+                "#4d0000"
+            ]
         ],
         "hover": {
             "pool": [
@@ -668,10 +876,10 @@
                 true,
                 "Poverty Points"
             ],
-            "S1701_C03_001E":[
+            "S1701_C03_001E": [
                 true,
                 "Poverty Rate"
-             ]
+            ]
         },
         "click": {
             "pool": [
@@ -698,10 +906,10 @@
                 true,
                 "Poverty Points"
             ],
-            "S1701_C03_001E":[
+            "S1701_C03_001E": [
                 true,
                 "Poverty Rate"
-             ],
+            ],
             "GEOID": [
                 true,
                 ""
@@ -859,6 +1067,100 @@
         }
     },
     "va_26_TEST": {
+        "transit_scoring_TEST": {
+            "name": "**TEST ONLY Transit Scoring 6.9.02 DO NOT USE!!",
+            "source_id": "va_transit_scoring_TEST_source",
+            "url": "mapbox://wodacooper.va_transit_scoring_122126",
+            "source_layer": "hello_world",
+            "layout": {
+                "visibility": "none"
+            },
+            "visible": false,
+            "fill": {
+                "fill-color": [
+                    "match",
+                    [
+                        "get",
+                        "zone"
+                    ],
+                    "rail_bus",
+                    "#6a1b9a",
+                    "rail",
+                    "#e53935",
+                    "bus",
+                    "#ffb300",
+                    "#000000"
+                ],
+                "fill-opacity": [
+                    "match",
+                    [
+                        "get",
+                        "zone"
+                    ],
+                    "none",
+                    0,
+                    0.5
+                ]
+            },
+            "legend": [
+                [
+                    "Rail 1/2 mi + Bus 1/4 mi",
+                    "#6a1b9a"
+                ],
+                [
+                    "Rail 1/2 mi",
+                    "#e53935"
+                ],
+                [
+                    "Bus 1/4 mi",
+                    "#ffb300"
+                ]
+            ],
+            "hover": {
+                "transit": [
+                    true,
+                    ""
+                ],
+                "pool": [
+                    true,
+                    "Pool"
+                ]
+            },
+            "click": {
+                "pool": [
+                    true,
+                    "Pool"
+                ],
+                "county_name": [
+                    true,
+                    "County/City"
+                ],
+                "transit": [
+                    true,
+                    "Transit"
+                ],
+                "pts_9_geo": [
+                    true,
+                    "9% Geographic Pool Pts"
+                ],
+                "pts_9_nc": [
+                    true,
+                    "9% New Construction Pool Pts"
+                ],
+                "pts_9_lha": [
+                    true,
+                    "9% LHA/Other Pool Pts"
+                ],
+                "pts_4pct": [
+                    true,
+                    "4% Application Pts"
+                ],
+                "pts_elderly": [
+                    true,
+                    "Elderly w/ On-Call Transport Pts"
+                ]
+            }
+        },
         "name": "**TEST ONLY 2027 DO NOT USE!!",
         "source_id": "va_26_TEST_source",
         "url": "mapbox://wodacooper.va_26_TEST",
@@ -870,20 +1172,35 @@
         "fill": {
             "fill-color": [
                 "step",
-                ["get", "score"],
+                [
+                    "get",
+                    "score"
+                ],
                 "#f5f5f5",
-                9,  "#737373",
-                10,  "#4575b4",
-                11, "#74add1",
-                12, "#abd9e9",
-                13, "#ffffbf",
-                14, "#fee090",
-                15, "#fdae61",
-                16, "#f46d43",
-                17, "#d73027",
-                18, "#a50026",
-                19, "#7f0000",
-                20, "#4d0000"
+                9,
+                "#737373",
+                10,
+                "#4575b4",
+                11,
+                "#74add1",
+                12,
+                "#abd9e9",
+                13,
+                "#ffffbf",
+                14,
+                "#fee090",
+                15,
+                "#fdae61",
+                16,
+                "#f46d43",
+                17,
+                "#d73027",
+                18,
+                "#a50026",
+                19,
+                "#7f0000",
+                20,
+                "#4d0000"
             ],
             "fill-opacity": [
                 "step",
@@ -900,23 +1217,62 @@
             "pool": "",
             "County": "County/City"
         },
-        "num_filters":{
+        "num_filters": {
             "score": "Total Points"
         },
         "legend": [
-            ["<9", "#f5f5f5"],
-            ["9","#737373"],
-            ["10", "#4575b4"],
-            ["11", "#74add1"],
-            ["12", "#abd9e9"],
-            ["13", "#ffffbf"],
-            ["14", "#fee090"],
-            ["15", "#fdae61"],
-            ["16", "#f46d43"],
-            ["17", "#d73027"],
-            ["18", "#a50026"],
-            ["19", "#7f0000"],
-            ["20", "#4d0000"]
+            [
+                "<9",
+                "#f5f5f5"
+            ],
+            [
+                "9",
+                "#737373"
+            ],
+            [
+                "10",
+                "#4575b4"
+            ],
+            [
+                "11",
+                "#74add1"
+            ],
+            [
+                "12",
+                "#abd9e9"
+            ],
+            [
+                "13",
+                "#ffffbf"
+            ],
+            [
+                "14",
+                "#fee090"
+            ],
+            [
+                "15",
+                "#fdae61"
+            ],
+            [
+                "16",
+                "#f46d43"
+            ],
+            [
+                "17",
+                "#d73027"
+            ],
+            [
+                "18",
+                "#a50026"
+            ],
+            [
+                "19",
+                "#7f0000"
+            ],
+            [
+                "20",
+                "#4d0000"
+            ]
         ],
         "hover": {
             "pool": [
@@ -943,10 +1299,10 @@
                 true,
                 "Poverty Points"
             ],
-            "S1702_C02_001E":[
+            "S1702_C02_001E": [
                 true,
                 "Poverty Rate"
-             ]
+            ]
         },
         "click": {
             "pool": [
@@ -973,10 +1329,10 @@
                 true,
                 "Poverty Points"
             ],
-            "S1702_C02_001E":[
+            "S1702_C02_001E": [
                 true,
                 "Poverty Rate"
-             ],
+            ],
             "GEOID": [
                 true,
                 ""
@@ -1134,5 +1490,4 @@
         }
     }
 }
-
 
