@@ -1067,94 +1067,6 @@
         }
     },
     "va_26_TEST": {
-        "transit_scoring_TEST": {
-            "name": "**TEST ONLY Transit Scoring 6.9.02 DO NOT USE!!",
-            "source_id": "va_transit_scoring_TEST_source",
-            "url": "mapbox://wodacooper.6wherk",
-            "source_layer": "hello_world",
-            "layout": {
-                "visibility": "none"
-            },
-            "visible": false,
-            "fill": {
-                "fill-color": [
-                    "match",
-                    [
-                        "get",
-                        "zone"
-                    ],
-                    "rail_bus",
-                    "#6a1b9a",
-                    "rail",
-                    "#e53935",
-                    "bus",
-                    "#ffb300",
-                    "#000000"
-                ],
-                "fill-opacity": [
-                    "match",
-                    [
-                        "get",
-                        "zone"
-                    ],
-                    "none",
-                    0,
-                    0.5
-                ]
-            },
-            "legend": [
-                [
-                    "Rail 1/2 mi + Bus 1/4 mi",
-                    "#6a1b9a"
-                ],
-                [
-                    "Rail 1/2 mi",
-                    "#e53935"
-                ],
-                [
-                    "Bus 1/4 mi",
-                    "#ffb300"
-                ]
-            ],
-            "hover": {
-                "transit": [
-                    true,
-                    ""
-                ],
-                "pool": [
-                    true,
-                    "Pool"
-                ]
-            },
-            "click": {
-                "pool": [
-                    true,
-                    "Pool"
-                ],
-                            "county": [true, "County/City"],
-                "transit": [
-                    true,
-                    "Transit"
-                ],
-                "pts_9_geo": [
-                    true,
-                    "9% Geographic Pool Pts"
-                ],
-                "pts_9_nc": [
-                    true,
-                    "9% New Construction Pool Pts"
-                ],
-                "pts_9_lha": [
-                    true,
-                    "9% LHA/Other Pool Pts"
-                ],
-                "pts_4pct": [
-                    true,
-                    "4% Application Pts"
-                ],
-                            "pts_eldr": [true, "Elderly w/ On-Call Transport Pts"]
-            }
-        },
         "name": "**TEST ONLY 2027 DO NOT USE!!",
         "source_id": "va_26_TEST_source",
         "url": "mapbox://wodacooper.va_26_TEST",
@@ -1482,6 +1394,99 @@
                 20.0
             ]
         }
+    },
+    "transit_scoring_TEST": {
+        "name": "**TEST ONLY Transit Scoring 6.9.02 DO NOT USE!!",
+        "source_id": "va_transit_scoring_TEST_source",
+        "url": "mapbox://wodacooper.6wherk",
+        "source_layer": "hello_world",
+        "layout": {
+            "visibility": "none"
+        },
+        "visible": false,
+        "fill": {
+            "fill-color": [
+                "match",
+                [
+                    "get",
+                    "zone"
+                ],
+                "rail_bus",
+                "#6a1b9a",
+                "rail",
+                "#e53935",
+                "bus",
+                "#ffb300",
+                "#000000"
+            ],
+            "fill-opacity": [
+                "match",
+                [
+                    "get",
+                    "zone"
+                ],
+                "none",
+                0,
+                0.5
+            ]
+        },
+        "legend": [
+            [
+                "Rail 1/2 mi + Bus 1/4 mi",
+                "#6a1b9a"
+            ],
+            [
+                "Rail 1/2 mi",
+                "#e53935"
+            ],
+            [
+                "Bus 1/4 mi",
+                "#ffb300"
+            ]
+        ],
+        "hover": {
+            "transit": [
+                true,
+                ""
+            ],
+            "pool": [
+                true,
+                "Pool"
+            ]
+        },
+        "click": {
+            "pool": [
+                true,
+                "Pool"
+            ],
+            "county": [
+                true,
+                "County/City"
+            ],
+            "transit": [
+                true,
+                "Transit"
+            ],
+            "pts_9_geo": [
+                true,
+                "9% Geographic Pool Pts"
+            ],
+            "pts_9_nc": [
+                true,
+                "9% New Construction Pool Pts"
+            ],
+            "pts_9_lha": [
+                true,
+                "9% LHA/Other Pool Pts"
+            ],
+            "pts_4pct": [
+                true,
+                "4% Application Pts"
+            ],
+            "pts_eldr": [
+                true,
+                "Elderly w/ On-Call Transport Pts"
+            ]
+        }
     }
 }
-
