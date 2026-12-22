@@ -1070,7 +1070,7 @@
         "transit_scoring_TEST": {
             "name": "**TEST ONLY Transit Scoring 6.9.02 DO NOT USE!!",
             "source_id": "va_transit_scoring_TEST_source",
-            "url": "mapbox://wodacooper.va_transit_scoring_122126",
+            "url": "mapbox://wodacooper.6wherk",
             "source_layer": "hello_world",
             "layout": {
                 "visibility": "none"
@@ -1131,10 +1131,7 @@
                     true,
                     "Pool"
                 ],
-                "county_name": [
-                    true,
-                    "County/City"
-                ],
+                            "county": [true, "County/City"],
                 "transit": [
                     true,
                     "Transit"
@@ -1155,10 +1152,7 @@
                     true,
                     "4% Application Pts"
                 ],
-                "pts_elderly": [
-                    true,
-                    "Elderly w/ On-Call Transport Pts"
-                ]
+                            "pts_eldr": [true, "Elderly w/ On-Call Transport Pts"]
             }
         },
         "name": "**TEST ONLY 2027 DO NOT USE!!",
