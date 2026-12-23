@@ -878,10 +878,221 @@
             ]
         }
     },
+    "score_27": {
+        "name": "2027 Score",
+        "source_id": "mi_27_source",
+        "url": "mapbox://wodacooper.mi_27",
+        "source_layer": "hello_world",
+        "layout": {
+            "visibility": "visible"
+        },
+        "visible": true,
+        "fill": {
+            "fill-color": [
+                "step",
+                [
+                    "get",
+                    "pts_no_amenities"
+                ],
+                "#999999",
+                2,
+                "#0000ff",
+                3,
+                "#ff00ff",
+                4,
+                "#00ff00",
+                5,
+                "#00ffff"
+            ],
+            "fill-opacity": [
+                "step",
+                [
+                    "get",
+                    "pts_no_amenities"
+                ],
+                0,
+                0.1,
+                5,
+                0.5,
+                0.3
+            ]
+        },
+        "legend": [
+            [
+                "5",
+                "#00ffff"
+            ],
+            [
+                "4",
+                "#00ff00"
+            ],
+            [
+                "3",
+                "#ff00ff"
+            ],
+            [
+                "2",
+                "#0000ff"
+            ],
+            [
+                "1",
+                "#999999"
+            ]
+        ],
+        "hover": {
+            "pool": [
+                true,
+                ""
+            ],
+            "NAMELSAD": [
+                true,
+                ""
+            ],
+            "pts_no_amenities": [
+                true,
+                "Score"
+            ]
+        },
+        "click": {
+            "pool": [
+                true,
+                ""
+            ],
+            "NAMELSAD": [
+                true,
+                "County"
+            ],
+            "pts_no_amenities": [
+                true,
+                "Score"
+            ],
+            "total_pts": [
+                true,
+                "Score with Amenities"
+            ],
+            "awards_pts": [
+                true,
+                ""
+            ],
+            "burden_pts": [
+                true,
+                ""
+            ]
+        },
+        "cat_filters": {
+            "pool": "",
+            "NAMELSAD": "County"
+        },
+        "num_filters": {
+            "total_pts": "Score with Amenities",
+            "pts_no_amenities": "Score w/o Amenities"
+        },
+        "cat_filter_vals": {
+            "pool": [
+                "rural",
+                "urban"
+            ],
+            "NAMELSAD": [
+                "Alcona County",
+                "Alger County",
+                "Allegan County",
+                "Alpena County",
+                "Antrim County",
+                "Arenac County",
+                "Baraga County",
+                "Barry County",
+                "Bay County",
+                "Benzie County",
+                "Berrien County",
+                "Branch County",
+                "Calhoun County",
+                "Cass County",
+                "Charlevoix County",
+                "Cheboygan County",
+                "Chippewa County",
+                "Clare County",
+                "Clinton County",
+                "Crawford County",
+                "Delta County",
+                "Dickinson County",
+                "Eaton County",
+                "Emmet County",
+                "Genesee County",
+                "Gladwin County",
+                "Gogebic County",
+                "Grand Traverse County",
+                "Gratiot County",
+                "Hillsdale County",
+                "Houghton County",
+                "Huron County",
+                "Ingham County",
+                "Ionia County",
+                "Iosco County",
+                "Iron County",
+                "Isabella County",
+                "Jackson County",
+                "Kalamazoo County",
+                "Kalkaska County",
+                "Kent County",
+                "Keweenaw County",
+                "Lake County",
+                "Lapeer County",
+                "Leelanau County",
+                "Lenawee County",
+                "Livingston County",
+                "Luce County",
+                "Mackinac County",
+                "Macomb County",
+                "Manistee County",
+                "Marquette County",
+                "Mason County",
+                "Mecosta County",
+                "Menominee County",
+                "Midland County",
+                "Missaukee County",
+                "Monroe County",
+                "Montcalm County",
+                "Montmorency County",
+                "Muskegon County",
+                "Newaygo County",
+                "Oakland County",
+                "Oceana County",
+                "Ogemaw County",
+                "Ontonagon County",
+                "Osceola County",
+                "Oscoda County",
+                "Otsego County",
+                "Ottawa County",
+                "Presque Isle County",
+                "Roscommon County",
+                "Saginaw County",
+                "Sanilac County",
+                "Schoolcraft County",
+                "Shiawassee County",
+                "St. Clair County",
+                "St. Joseph County",
+                "Tuscola County",
+                "Van Buren County",
+                "Washtenaw County",
+                "Wayne County",
+                "Wexford County"
+            ]
+        },
+        "num_filter_vals": {
+            "total_pts": [
+                0.0,
+                12.0
+            ],
+            "pts_no_amenities": [
+                0.0,
+                5.0
+            ]
+        }
+    },
     "test": {
-        "name": "2026 Score Standardized",
+        "name": "2027 Score Standardized",
         "source_id": "standardize",
-        "url": "mapbox://wodacooper.mi_26",
+        "url": "mapbox://wodacooper.mi_27",
         "source_layer": "hello_world",
         "layout": {
             "visibility": "none"
